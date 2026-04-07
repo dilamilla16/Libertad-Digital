@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Libertad-Digital — Desarrollo web profesional en Huanta, Perú. Sitios corporativos, e-commerce y landing pages." />
+  <title>Libertad-Digital</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="logo">Libertad-<span>Digital</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="about.html">Nosotros</a></li>
+      <li><a href="services.html">Servicios</a></li>
+      <li><a href="projects.html">Proyectos</a></li>
+      <li><a href="contact.html">Contacto</a></li>
+    </ul>
+    <a href="contact.html#contactSection" class="nav-cta">Cotizar</a>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Inicio</a>
+    <a href="about.html">Nosotros</a>
+    <a href="services.html">Servicios</a>
+    <a href="projects.html">Proyectos</a>
+    <a href="contact.html">Contacto</a>
+  </div>
+
+  <!-- HERO -->
+  <div class="page-hero">
+    <p class="page-hero-tag reveal">Nuestro trabajo</p>
+    <h1 class="reveal delay-1">Proyectos que hablan <em>por sí solos</em></h1>
+    <p class="reveal delay-2">Cada proyecto cuenta una historia de colaboración, desafíos resueltos y resultados reales
+      que transforman negocios.</p>
+  </div>
+
+  <!-- FILTROS -->
+  <section class="section" style="padding-bottom: 0;">
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">Todos</button>
+      <button class="filter-btn" data-filter="corporativo">Corporativo</button>
+      <button class="filter-btn" data-filter="ecommerce">E-Commerce</button>
+      <button class="filter-btn" data-filter="landing">Landing Page</button>
+      <button class="filter-btn" data-filter="portafolio">Portafolio</button>
+    </div>
+  </section>
+
+  <!-- PROYECTOS -->
+  <section class="section">
+    <div class="projects-grid" id="projectsGrid">
+
+      <div class="project-card reveal" data-category="ecommerce">
+        <div class="proj-thumbnail">
+          <div class="proj-mockup">
+            <div class="pm-bar"><span></span><span></span><span></span></div>
+            <div class="pm-body">
+              <div class="pm-hero-strip"></div>
+              <div class="pm-products">
+                <div class="pm-prod"></div>
+                <div class="pm-prod"></div>
+                <div class="pm-prod"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-category-tag">E-Commerce</span>
+          <h3 class="proj-name">Tienda Online de Moda Peruana</h3>
+          <p class="proj-brief">Plataforma de ventas con 500+ productos, integración Culqi y panel admin personalizado.
+            Incrementó ventas un 340%.</p>
+          <div class="proj-tech-row">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JS</span>
+            <span class="tech-tag">PHP</span>
+          </div>
+          <div class="proj-result">
+            <span class="result-lbl">Resultado</span>
+            <span class="result-val">+340% ventas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal delay-1" data-category="corporativo">
+        <div class="proj-thumbnail dark">
+          <div class="proj-mockup">
+            <div class="pm-bar dark"><span></span><span></span><span></span></div>
+            <div class="pm-body dark">
+              <div class="pm-nav-sim"></div>
+              <div class="pm-hero-strip dark"></div>
+              <div class="pm-cols">
+                <div class="pm-col"></div>
+                <div class="pm-col"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-category-tag">Corporativo</span>
+          <h3 class="proj-name">Estudio Legal Huanta</h3>
+          <p class="proj-brief">Sitio profesional para firma de abogados con sistema de reserva de citas online y blog
+            jurídico.</p>
+          <div class="proj-tech-row">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JavaScript</span>
+          </div>
+          <div class="proj-result">
+            <span class="result-lbl">Resultado</span>
+            <span class="result-val">+200% consultas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal delay-2" data-category="landing">
+        <div class="proj-thumbnail warm">
+          <div class="proj-mockup">
+            <div class="pm-bar"><span></span><span></span><span></span></div>
+            <div class="pm-body">
+              <div class="pm-hero-strip warm"></div>
+              <div class="pm-cta-sim">
+                <div class="pm-btn-sim"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-category-tag">Landing Page</span>
+          <h3 class="proj-name">Campaña Inmobiliaria Lima</h3>
+          <p class="proj-brief">Landing de alta conversión para proyecto residencial en Miraflores. 40% de tasa de
+            contacto en campaña.</p>
+          <div class="proj-tech-row">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JS</span>
+          </div>
+          <div class="proj-result">
+            <span class="result-lbl">Conversión</span>
+            <span class="result-val">40% leads</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal" data-category="portafolio">
+        <div class="proj-thumbnail mint">
+          <div class="proj-mockup">
+            <div class="pm-bar"><span></span><span></span><span></span></div>
+            <div class="pm-body">
+              <div class="pm-gallery">
+                <div class="pm-gal-item tall"></div>
+                <div class="pm-gal-side">
+                  <div class="pm-gal-item"></div>
+                  <div class="pm-gal-item"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-category-tag">Portafolio</span>
+          <h3 class="proj-name">Arquitecto Independiente</h3>
+          <p class="proj-brief">Galería elegante para mostrar proyectos arquitectónicos con experiencia visual inmersiva
+            y navegación fluida.</p>
+          <div class="proj-tech-row">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JS</span>
+          </div>
+          <div class="proj-result">
+            <span class="result-lbl">Resultado</span>
+            <span class="result-val">3 proyectos cerrados</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal delay-1" data-category="corporativo">
+        <div class="proj-thumbnail">
+          <div class="proj-mockup">
+            <div class="pm-bar"><span></span><span></span><span></span></div>
+            <div class="pm-body">
+              <div class="pm-hero-strip"></div>
+              <div class="pm-cols">
+                <div class="pm-col"></div>
+                <div class="pm-col"></div>
+                <div class="pm-col"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-category-tag">Corporativo</span>
+          <h3 class="proj-name">Clínica Dental Huanta</h3>
+          <p class="proj-brief">Sitio institucional con sistema de citas online, catálogo de tratamientos y galería de
+            resultados antes/después.</p>
+          <div class="proj-tech-row">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">PHP</span>
+          </div>
+          <div class="proj-result">
+            <span class="result-lbl">Resultado</span>
+            <span class="result-val">+150% citas</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal delay-2" data-category="ecommerce">
+        <div class="proj-thumbnail dark">
+          <div class="proj-mockup">
+            <div class="pm-bar dark"><span></span><span></span><span></span></div>
+            <div class="pm-body dark">
+              <div class="pm-hero-strip dark"></div>
+              <div class="pm-products">
+                <div class="pm-prod dark"></div>
+                <div class="pm-prod dark"></div>
+                <div class="pm-prod dark"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="proj-info">
+          <span class="proj-category-tag">E-Commerce</span>
+          <h3 class="proj-name">Artesanías Ayacuchanas</h3>
+          <p class="proj-brief">Tienda online para exportación de artesanías peruanas con versión en español e inglés y
+            envíos internacionales.</p>
+          <div class="proj-tech-row">
+            <span class="tech-tag">HTML</span>
+            <span class="tech-tag">CSS</span>
+            <span class="tech-tag">JS</span>
+            <span class="tech-tag">MySQL</span>
+          </div>
+          <div class="proj-result">
+            <span class="result-lbl">Resultado</span>
+            <span class="result-val">Ventas a 8 países</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="no-results" id="noResults" style="display:none;">
+      <p>No hay proyectos en esta categoría aún.</p>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="section section-dark" style="text-align:center;">
+    <div style="max-width:580px; margin:0 auto;">
+      <p class="section-tag reveal" style="justify-content:center;">¿Te gustó lo que viste?</p>
+      <h2 class="section-title reveal delay-1" style="color:var(--white);">Tu proyecto podría estar aquí</h2>
+      <p class="section-sub reveal delay-2" style="margin:0 auto 2rem;">Cuéntanos tu idea y te mostramos cómo la
+        haríamos realidad.</p>
+      <a href="contact.html" class="btn btn-gold reveal delay-3">Iniciar mi proyecto</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Libertad-<span>Digital</span></a>
+        <p>Estudio de desarrollo web profesional en Huanta, Perú.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Redes Sociales</h4>
+        <ul>
+          <li><a href="https://facebook.com/Libertad-Digital" target="_blank" title="Facebook"><i
+                class="fab fa-facebook-f"></i> Facebook</a></li>
+          <li><a href="https://instagram.com/Libertad-Digital" target="_blank" title="Instagram"><i
+                class="fab fa-instagram"></i> Instagram</a></li>
+          <li><a href="https://linkedin.com/company/Libertad-Digital" target="_blank" title="LinkedIn"><i
+                class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+          <li><a href="https://twitter.com/Libertad-Digital" target="_blank" title="Twitter"><i
+                class="fab fa-twitter"></i> Twitter</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="services.html"><i class="fas fa-building"></i> Corporativos</a></li>
+          <li><a href="services.html"><i class="fas fa-shopping-cart"></i> E-Commerce</a></li>
+          <li><a href="services.html"><i class="fas fa-rocket"></i> Landing Pages</a></li>
+          <li><a href="services.html"><i class="fas fa-search"></i> SEO</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:hola@libertad-digital.pe"><i class="fas fa-envelope"></i> hablemos@libertad-digital.pe</a>
+          </li>
+          <li><a href="https://wa.me/51991258022?text=Hola%20quiero%20información"><i class="fab fa-whatsapp"></i> +51
+              991 258 022</a></li>
+          <li><a href="contact.html#contactForm"><i class="fas fa-paper-plane"></i> Formulario</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Libertad-Digital. Todos los derechos reservados.</p>
+      <p>Hecho con precisión en Huanta, Perú</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

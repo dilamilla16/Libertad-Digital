@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Libertad-Digital — Desarrollo web profesional en Huanta, Perú. Sitios corporativos, e-commerce y landing pages." />
+  <title>Libertad-Digital</title>
+  <link rel="icon" type="image/png" href="img/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="logo">Libertad-<span>Digital</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="about.html">Nosotros</a></li>
+      <li><a href="services.html">Servicios</a></li>
+      <li><a href="projects.html">Proyectos</a></li>
+      <li><a href="contact.html">Contacto</a></li>
+    </ul>
+    <a href="contact.html#contactSection" class="nav-cta">Cotizar</a>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Inicio</a>
+    <a href="about.html">Nosotros</a>
+    <a href="services.html">Servicios</a>
+    <a href="projects.html">Proyectos</a>
+    <a href="contact.html">Contacto</a>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Sección principal de bienvenida">
+    <div class="hero-content">
+      <p class="hero-tag reveal">Desarrollo Web Profesional · Huanta, Perú</p>
+
+      <h1 class="hero-title reveal delay-1">
+        Creamos sitios web que <em>impulsan</em> tu negocio
+      </h1>
+
+      <p class="hero-sub reveal delay-2">
+        Diseño elegante, código limpio y resultados medibles. Transformamos tu presencia digital en una herramienta de
+        crecimiento real.
+      </p>
+
+      <div class="hero-btns reveal delay-3">
+        <a href="services.html" class="btn btn-primary">Ver servicios</a>
+        <a href="projects.html" class="btn btn-outline">Ver proyectos</a>
+      </div>
+    </div>
+
+    <!-- Visual elements with metrics -->
+    <div class="hero-visual reveal delay-2">
+
+      <!-- Main project card with code example -->
+      <div class="hero-card card-main">
+        <p class="card-label">Proyecto activo</p>
+        <p class="card-value">E-Commerce Premium</p>
+        <p class="card-desc">Tienda completa con pasarela de pago</p>
+        <div class="code-block" role="img" aria-label="Ejemplo de código JavaScript">
+          <span class="k">const</span> site = {<br>
+          &nbsp;&nbsp;speed: <span class="s">'98/100'</span>,<br>
+          &nbsp;&nbsp;seo: <span class="s">'optimizado'</span><br>
+          };
+        </div>
+      </div>
+
+      <!-- Performance metrics card -->
+      <div class="hero-card card-accent">
+        <p class="card-label">Rendimiento</p>
+        <p class="card-value">98<span class="card-value-sm">/100</span></p>
+        <p class="card-desc">PageSpeed Score</p>
+      </div>
+
+      <!-- Delivery time card -->
+      <div class="hero-card card-stat">
+        <p class="card-label">Entregado en</p>
+        <p class="card-value">14 días</p>
+        <p class="card-desc">Tiempo promedio de entrega</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <div class="stats-bar">
+    <div class="stat-item reveal">
+      <span class="stat-num" data-count="10" data-suffix="+">0</span>
+      <span class="stat-lbl">Proyectos completados</span>
+    </div>
+    <div class="stat-item reveal delay-1">
+      <span class="stat-num" data-count="98" data-suffix="%">0</span>
+      <span class="stat-lbl">Clientes satisfechos</span>
+    </div>
+    <div class="stat-item reveal delay-2">
+      <span class="stat-num" data-count="2" data-suffix="+">0</span>
+      <span class="stat-lbl">Años de experiencia</span>
+    </div>
+    <div class="stat-item reveal delay-3">
+      <span class="stat-num" data-count="14" data-suffix=" días">0</span>
+      <span class="stat-lbl">Tiempo promedio entrega</span>
+    </div>
+  </div>
+
+  <!-- SERVICIOS PREVIEW -->
+  <section class="section">
+    <div class="preview-header">
+      <div>
+        <p class="section-tag reveal">Lo que hacemos</p>
+        <h2 class="section-title reveal delay-1">Nuestros servicios</h2>
+      </div>
+      <a href="services.html" class="btn btn-outline-gold reveal delay-2">Ver todos →</a>
+    </div>
+
+    <div class="services-preview-grid">
+      <div class="srv-card reveal">
+        <span class="srv-num">01</span>
+        <h3 class="srv-name">Sitios Corporativos</h3>
+        <p class="srv-desc">Presencia profesional que comunica autoridad y confianza a tu audiencia.</p>
+      </div>
+      <div class="srv-card reveal delay-1">
+        <span class="srv-num">02</span>
+        <h3 class="srv-name">Landing Pages</h3>
+        <p class="srv-desc">Páginas de aterrizaje optimizadas para convertir visitantes en clientes.</p>
+      </div>
+      <div class="srv-card reveal delay-2">
+        <span class="srv-num">03</span>
+        <h3 class="srv-name">E-Commerce</h3>
+        <p class="srv-desc">Tiendas online completas con gestión de inventario y pagos integrados.</p>
+      </div>
+      <div class="srv-card reveal delay-3">
+        <span class="srv-num">04</span>
+        <h3 class="srv-name">Optimización SEO</h3>
+        <p class="srv-desc">Mejora tu posicionamiento en Google con estrategias técnicas y de contenido.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROYECTO DESTACADO -->
+  <section class="section section-smoke">
+    <div class="featured-header">
+      <p class="section-tag reveal">Trabajo reciente</p>
+      <h2 class="section-title reveal delay-1">Proyecto destacado</h2>
+    </div>
+    <div class="featured-project reveal delay-2">
+      <div class="featured-visual">
+        <div class="featured-mockup">
+          <div class="mockup-bar">
+            <span></span><span></span><span></span>
+          </div>
+          <div class="mockup-content">
+            <div class="mockup-hero-sim"></div>
+            <div class="mockup-row">
+              <div class="mockup-block tall"></div>
+              <div class="mockup-block"></div>
+              <div class="mockup-block"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="featured-info">
+        <p class="proj-cat">E-Commerce · Retail</p>
+        <h3 class="proj-title">Tienda Online de Moda Peruana</h3>
+        <p class="proj-desc">Plataforma de ventas completa para una marca de ropa local con catálogo de 500+ productos,
+          integración con Culqi y panel de administración personalizado. Incrementó sus ventas online en un 340% en el
+          primer trimestre.</p>
+        <div class="proj-meta">
+          <div class="proj-meta-item">
+            <span class="meta-lbl">Duración</span>
+            <span class="meta-val">3 semanas</span>
+          </div>
+          <div class="proj-meta-item">
+            <span class="meta-lbl">Tecnologías</span>
+            <span class="meta-val">HTML · CSS · JS · PHP</span>
+          </div>
+          <div class="proj-meta-item">
+            <span class="meta-lbl">Resultado</span>
+            <span class="meta-val">+340% ventas</span>
+          </div>
+        </div>
+        <a href="projects.html" class="btn btn-primary">Ver todos los proyectos</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA FINAL -->
+  <section class="section section-dark cta-section">
+    <div class="cta-inner reveal">
+      <p class="section-tag" style="justify-content:center;">¿Empezamos?</p>
+      <h2 class="cta-title">Tu próximo sitio web <em>empieza aquí</em></h2>
+      <p class="cta-sub">Cuéntanos tu idea y te enviamos una propuesta sin costo en menos de 24 horas.</p>
+      <a href="contact.html" class="btn btn-gold">Solicitar propuesta gratuita</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Libertad-<span>Digital</span></a>
+        <p>Estudio de desarrollo web profesional en Huanta, Perú.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Redes Sociales</h4>
+        <ul>
+          <li><a href="https://facebook.com/Libertad-Digital" target="_blank" title="Facebook"><i
+                class="fab fa-facebook-f"></i> Facebook</a></li>
+          <li><a href="https://instagram.com/Libertad-Digital" target="_blank" title="Instagram"><i
+                class="fab fa-instagram"></i> Instagram</a></li>
+          <li><a href="https://linkedin.com/company/Libertad-Digital" target="_blank" title="LinkedIn"><i
+                class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+          <li><a href="https://twitter.com/Libertad-Digital" target="_blank" title="Twitter"><i
+                class="fab fa-twitter"></i> Twitter</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="services.html"><i class="fas fa-building"></i> Corporativos</a></li>
+          <li><a href="services.html"><i class="fas fa-shopping-cart"></i> E-Commerce</a></li>
+          <li><a href="services.html"><i class="fas fa-rocket"></i> Landing Pages</a></li>
+          <li><a href="services.html"><i class="fas fa-search"></i> SEO</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:hola@libertad-digital.pe"><i class="fas fa-envelope"></i> hablemos@libertad-digital.pe</a>
+          </li>
+          <li><a href="https://wa.me/51991258022?text=Hola%20quiero%20información"><i class="fab fa-whatsapp"></i> +51
+              991 258 022</a></li>
+          <li><a href="contact.html#contactForm"><i class="fas fa-paper-plane"></i> Formulario</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Libertad-Digital. Todos los derechos reservados.</p>
+      <p>Hecho con precisión en Huanta, Perú</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>

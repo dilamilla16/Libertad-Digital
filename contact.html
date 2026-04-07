@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="Libertad-Digital — Desarrollo web profesional en Huanta, Perú. Sitios corporativos, e-commerce y landing pages." />
+  <title>Libertad-Digital</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600&family=DM+Sans:wght@300;400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="index.html" class="logo">Libertad-<span>Digital</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="about.html">Nosotros</a></li>
+      <li><a href="services.html">Servicios</a></li>
+      <li><a href="projects.html">Proyectos</a></li>
+      <li><a href="contact.html">Contacto</a></li>
+    </ul>
+    <a href="contact.html#contactSection" class="nav-cta">Cotizar</a>
+    <button class="hamburger" id="hamburger" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Inicio</a>
+    <a href="about.html">Nosotros</a>
+    <a href="services.html">Servicios</a>
+    <a href="projects.html">Proyectos</a>
+    <a href="contact.html">Contacto</a>
+  </div>
+
+  <!-- HERO -->
+  <div class="page-hero">
+    <p class="page-hero-tag reveal">Hablemos</p>
+    <h1 class="reveal delay-1">¿Listo para crear tu <em>próximo proyecto?</em></h1>
+    <p class="reveal delay-2">Comparte tu idea y te enviamos una propuesta detallada sin costo en menos de 24 horas.
+      Respuesta rápida, sin compromisos.</p>
+  </div>
+
+  <!-- CONTACTO PRINCIPAL -->
+  <section class="section contact-section" id="contactSection">
+    <div class="contact-layout">
+
+      <!-- INFO -->
+      <div class="contact-info reveal">
+        <div class="info-block">
+          <p class="section-tag">Datos de contacto</p>
+
+          <div class="info-items">
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-envelope"></i></div>
+              <div>
+                <p class="info-lbl">Email</p>
+                <a href="mailto:hola@Libertad-Digital.pe" class="info-val">hola@Libertad-Digital.pe</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-phone"></i></div>
+              <div>
+                <p class="info-lbl">WhatsApp</p>
+                <a href="https://wa.me/51991258022?text=Hola%20quiero%20información" target="_blank"
+                  class="info-val">+51 991 258 022</a>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-location-dot"></i></div>
+              <div>
+                <p class="info-lbl">Ubicación</p>
+                <p class="info-val">Huanta, Ayacucho — Perú</p>
+              </div>
+            </div>
+            <div class="info-item">
+              <div class="info-icon"><i class="fas fa-clock"></i></div>
+              <div>
+                <p class="info-lbl">Horario de atención</p>
+                <p class="info-val">Lun – Vie &nbsp;·&nbsp; 7:00 pm – 11:00 pm</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="info-promise">
+          <p class="promise-title">Nuestra promesa</p>
+          <ul class="promise-list">
+            <li>Respondemos en menos de 24 horas</li>
+            <li>Propuesta detallada sin costo</li>
+            <li>Sin compromisos ni presión</li>
+            <li>Presupuesto ajustado a tu realidad</li>
+          </ul>
+        </div>
+
+        <div class="info-social">
+          <p class="info-lbl" style="margin-bottom:.8rem;">Síguenos</p>
+          <div class="social-links">
+            <a href="https://facebook.com/Libertad-Digital" target="_blank" title="Facebook"><i
+                class="fab fa-facebook-f"></i></a>
+            <a href="https://instagram.com/Libertad-Digital" target="_blank" title="Instagram"><i
+                class="fab fa-instagram"></i></a>
+            <a href="https://linkedin.com/company/Libertad-Digital" target="_blank" title="LinkedIn"><i
+                class="fab fa-linkedin-in"></i></a>
+            <a href="https://twitter.com/Libertad-Digital" target="_blank" title="Twitter"><i
+                class="fab fa-twitter"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORMULARIO -->
+      <div class="form-wrap reveal delay-2">
+        <form class="contact-form" id="contactForm" novalidate>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="nombre">Nombre completo *</label>
+              <input type="text" id="nombre" name="nombre" class="form-input" placeholder="Tu nombre" required />
+              <span class="form-error" id="nombreError">Por favor ingresa tu nombre.</span>
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="email">Correo electrónico *</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="tu@email.com" required />
+              <span class="form-error" id="emailError">Ingresa un email válido.</span>
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label" for="telefono">Teléfono / WhatsApp</label>
+              <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="+51 9XX XXX XXX" />
+            </div>
+            <div class="form-group">
+              <label class="form-label" for="empresa">Empresa (opcional)</label>
+              <input type="text" id="empresa" name="empresa" class="form-input" placeholder="Nombre de tu empresa" />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="servicio">¿Qué servicio necesitas? *</label>
+            <select id="servicio" name="servicio" class="form-select" required>
+              <option value="">Selecciona una opción</option>
+              <option value="corporativo">Sitio corporativo</option>
+              <option value="landing">Landing page</option>
+              <option value="ecommerce">E-Commerce</option>
+              <option value="portafolio">Portafolio</option>
+              <option value="mantenimiento">Mantenimiento web</option>
+              <option value="seo">Optimización SEO</option>
+              <option value="otro">Otro / No sé todavía</option>
+            </select>
+            <span class="form-error" id="servicioError">Selecciona un servicio.</span>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="presupuesto">Presupuesto aproximado</label>
+            <select id="presupuesto" name="presupuesto" class="form-select">
+              <option value="">Selecciona un rango</option>
+              <option>Menos de S/ 500</option>
+              <option>S/ 500 – S/ 1,000</option>
+              <option>S/ 1,000 – S/ 2,500</option>
+              <option>S/ 2,500 – S/ 5,000</option>
+              <option>Más de S/ 5,000</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="mensaje">Cuéntanos tu proyecto *</label>
+            <textarea id="mensaje" name="mensaje" class="form-textarea" rows="5"
+              placeholder="Describe brevemente qué necesitas, a quién va dirigido tu sitio y si tienes alguna referencia de diseño..."
+              required></textarea>
+            <span class="form-error" id="mensajeError">Cuéntanos algo sobre tu proyecto.</span>
+            <span class="char-count" id="charCount">0 / 500</span>
+          </div>
+
+          <div class="form-check">
+            <input type="checkbox" id="terms" name="terms" required />
+            <label for="terms">Acepto que Libertad-Digital me contacte con información sobre mi consulta.</label>
+          </div>
+
+          <button type="submit" class="btn btn-gold form-submit" id="submitBtn">
+            <span class="submit-text">Enviar mensaje</span>
+            <span class="submit-loading" style="display:none;">Enviando...</span>
+          </button>
+
+        </form>
+
+        <!-- ÉXITO -->
+        <div class="form-success" id="formSuccess">
+          <div class="success-icon">✓</div>
+          <h3>¡Mensaje recibido!</h3>
+          <p>Gracias por contactarnos. Te responderemos en menos de 24 horas con una propuesta personalizada para tu
+            proyecto.</p>
+          <a href="index.html" class="btn btn-outline-gold" style="margin-top:1.5rem;">Volver al inicio</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAPA / UBICACIÓN VISUAL -->
+  <section class="section section-smoke location-section">
+    <div class="location-inner">
+      <div class="location-info reveal">
+        <p class="section-tag">Dónde estamos</p>
+        <h2 class="section-title">Huanta, Perú</h2>
+        <p class="section-sub">Trabajamos con clientes de todo el país de manera remota. Si estás en Huanta o la
+          región Ayacucho, también podemos reunirnos en persona.</p>
+      </div>
+      <div class="location-map reveal delay-2">
+        <iframe class="map-visual" src="https://maps.google.com/maps?q=-12.9367608,-74.2506449&z=16&output=embed"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">Libertad-<span>Digital</span></a>
+        <p>Estudio de desarrollo web profesional en Huanta, Perú.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Redes Sociales</h4>
+        <ul>
+          <li><a href="https://facebook.com/Libertad-Digital" target="_blank" title="Facebook"><i
+                class="fab fa-facebook-f"></i> Facebook</a></li>
+          <li><a href="https://instagram.com/Libertad-Digital" target="_blank" title="Instagram"><i
+                class="fab fa-instagram"></i> Instagram</a></li>
+          <li><a href="https://linkedin.com/company/Libertad-Digital" target="_blank" title="LinkedIn"><i
+                class="fab fa-linkedin-in"></i> LinkedIn</a></li>
+          <li><a href="https://twitter.com/Libertad-Digital" target="_blank" title="Twitter"><i
+                class="fab fa-twitter"></i> Twitter</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Servicios</h4>
+        <ul>
+          <li><a href="services.html"><i class="fas fa-building"></i> Corporativos</a></li>
+          <li><a href="services.html"><i class="fas fa-shopping-cart"></i> E-Commerce</a></li>
+          <li><a href="services.html"><i class="fas fa-rocket"></i> Landing Pages</a></li>
+          <li><a href="services.html"><i class="fas fa-search"></i> SEO</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mailto:hola@libertad-digital.pe"><i class="fas fa-envelope"></i> hablemos@libertad-digital.pe</a>
+          </li>
+          <li><a href="https://wa.me/51991258022?text=Hola%20quiero%20información"><i class="fab fa-whatsapp"></i> +51
+              991 258 022</a></li>
+          <li><a href="contact.html#contactForm"><i class="fas fa-paper-plane"></i> Formulario</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Libertad-Digital. Todos los derechos reservados.</p>
+      <p>Hecho con precisión en Huanta, Perú</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+
+</html>
